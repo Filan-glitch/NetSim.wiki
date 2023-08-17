@@ -30,7 +30,7 @@ In the request, we only set the method, URI, and version, excluding other detail
 
 We don't utilize any options within the TCP protocol, resulting in a constant data offset of 0. Only the ACK, PSH, FIN, and SYN flags can be set; all other flags are consistently set to 0. The header length is always set to 5. The urgent pointer is always set to 0. Sequence and acknowledgment numbers are not calculated correctly.
 
-### We have not implemented TCP Flow and Congestion Control!
+**We have not implemented TCP Flow and Congestion Control!**
 
 ## UDP
 
