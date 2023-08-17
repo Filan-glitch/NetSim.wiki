@@ -8,7 +8,7 @@ We have divided our packages into two parts: headers and data sent by clients. T
 
 The abstraction of the packets results in incorrect checksum calculations. Additionally, if the package is modified while traversing the network, the checksum is not recalculated. Moreover, the checksums are not validated.
 
-## IP Address Distribution
+## IP Address
 
 IP addresses are randomly assigned using the following structure: In a local network, the subnet mask is 255.255.255.0. The router's default IP address always ends with 1, and it increments by one for every host. The router also has a randomly assigned global IP address.
 
