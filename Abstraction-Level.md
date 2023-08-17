@@ -1,5 +1,3 @@
-# Abstraction Level
-
 ## Packages
 
 We have divided our packages into two parts: headers and data sent by clients. Typically, the entire package is transmitted as a byte array. However, in our case, package data is represented as classes and stored in a QVector. Furthermore, each protocol consists of a QVector that stores the header attributes. Each header attribute includes a value, a size in bits, and a name. Lastly, the content data is stored in a separate QVector<quint8>.
