@@ -1,5 +1,3 @@
-# Description
-
 Welcome to the Network Simulator project! This simulator is designed to provide an interactive and educational environment for learning about networking concepts. With the ability to create clients and servers, simulate HTTP GET requests, and exchange packets between devices, this simulator offers a hands-on experience for understanding networking principles.
 
 ## Features
