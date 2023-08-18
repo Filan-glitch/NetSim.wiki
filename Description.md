@@ -1,4 +1,6 @@
-Welcome to the Network Simulator project! This simulator is designed to provide an interactive and educational environment for learning about networking concepts. With the ability to create clients and servers, simulate HTTP GET requests, and exchange packets between devices, this simulator offers a hands-on experience for understanding networking principles.
+# Network Simulation
+
+Welcome to the Network Simulation project! This simulation is designed to provide an interactive and educational environment for learning about networking concepts. With the ability to create clients and servers, simulate HTTP GET requests, and exchange packets between devices, this simulator offers a hands-on experience for understanding networking principles.
 
 ## Features
 
@@ -14,18 +16,18 @@ Welcome to the Network Simulator project! This simulator is designed to provide 
 To begin using the Network Simulator:
 
 1. Clone or download the repository.
-2. Follow the setup instructions in the [Installation Guide](link-to-installation-guide).
+2. Follow the setup instructions in the [Installation Guide](Getting-started.md).
 3. Create your own clients and servers using the provided code templates.
 4. Experiment with sending HTTP GET requests and observing packet exchanges.
 5. Explore the Packet Analysis tab to gain insights into network traffic.
 
 ## Roadmap
 
-We are committed to expanding and enhancing the Network Simulator to provide even more valuable learning experiences. To learn about our future plans and upcoming features, please refer to our [Roadmap](https://github.com/Filan-glitch/NetSim/wiki/Roadmap).
+We are committed to expanding and enhancing the Network Simulator to provide even more valuable learning experiences. To learn about our future plans and upcoming features, please refer to our [Roadmap](FAQ.md).
 
 ## Contributing
 
-We welcome contributions from the community to help improve and extend the Network Simulator. If you're interested in contributing, please refer to our [FAQ](https://github.com/Filan-glitch/NetSim/wiki/FAQ).
+We welcome contributions from the community to help improve and extend the Network Simulator. If you're interested in contributing, please refer to our [FAQ]().
 
 ## Contact Us
 

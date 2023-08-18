@@ -8,15 +8,14 @@ Certainly! We are open-source and welcome contributions from developers like you
 
 Absolutely! We are open to various inquiries related to the project, business matters, and any other requests.
 
-- Finn Discord: tba
+- Finn Discord: filan03
 - Felix Discord: tba
-
-- Finn LinkedIn: tba
-- Felix LinkedIn: tba
+- [Finn LinkedIn](https://www.linkedin.com/in/filan)
+- [Felix LinkedIn](https://www.linkedin.com/in/)
 
 ## **What Prompted the Initiation of This Project?**
 
-This project is a component of the "Operating Systems" module within our studies at Ruhrwest University of Applied Sciences.
+This project is a component of the "Operating Systems" module within our studies at Ruhr West University of Applied Sciences.
 
 ## **Is This Simulator Suitable for Educational Purposes?**
 
