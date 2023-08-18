@@ -33,4 +33,4 @@ We welcome contributions from the community to help improve and extend the Netwo
 
 If you have any questions, feedback, or suggestions, please reach out to us through our contacts given in the FAQ [FAQ](https://github.com/Filan-glitch/NetSim/wiki/FAQ).
 
-Happy networking learning with the Network Simulator!
+Happy networking with NetSim!
