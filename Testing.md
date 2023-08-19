@@ -1,4 +1,4 @@
-# We need your help\!
+# We need your help!
 
 Currently our project is in a very early stage and it is not tested thoroughly. We are looking for people who are interested in helping us to improve this project. We would appreciate if you could just write tests for our project. See [Installation Guide](https://github.com/Filan-glitch/NetSim/wiki/Getting-started) for more information.
 

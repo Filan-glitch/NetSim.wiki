@@ -6,12 +6,7 @@ Certainly! We are open-source and welcome contributions from developers like you
 
 ## **Can I Get in Touch with the Developers?**
 
-Absolutely! We are open to various inquiries related to the project, business matters, and any other requests.
-
-- Finn Discord: filan03
-- Felix Discord: tba
-- [Finn LinkedIn](https://www.linkedin.com/in/filan)
-- [Felix LinkedIn](https://www.linkedin.com/in/)
+Absolutely! We are open to various inquiries related to the project, business matters, and any other requests. You can find our contact information in the [Contact Us](https://github.com/Filan-glitch/NetSim/wiki/Contact) section.
 
 ## **What Prompted the Initiation of This Project?**
 
@@ -27,4 +22,4 @@ The simulator was built utilizing C++ and the Qt Framework, enabling efficient n
 
 ## **How Can I Report a Bug or Propose an Enhancement?**
 
-You can report bugs or suggest enhancements by opening an issue in the GitHub repository. Please furnish detailed information and step-by-step instructions for reproduction to facilitate better comprehension.
+You can report bugs or suggest enhancements by opening an [issue](https://github.com/Filan-glitch/NetSim/wiki/Issues) in the GitHub repository. Please furnish detailed information and step-by-step instructions for reproduction to facilitate better comprehension.

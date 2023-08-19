@@ -3,7 +3,7 @@
 
 - [Home](https://github.com/Filan-glitch/NetSim/wiki)
 - [Changelog](https://github.com/Filan-glitch/NetSim/wiki/Changelog)
-- [Networktopology](https://github.com/Filan-glitch/NetSim/wiki/Networktopology)
+- [Networkarchitecture](https://github.com/Filan-glitch/NetSim/wiki/Networkarchitecture)
 - [Glossary](https://github.com/Filan-glitch/NetSim/wiki/Glossary)
 - [FAQ](https://github.com/Filan-glitch/NetSim/wiki/FAQ)
 - [Contact Us](https://github.com/Filan-glitch/NetSim/wiki/Contact)

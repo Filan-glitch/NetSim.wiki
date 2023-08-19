@@ -1,0 +1,1 @@
+NetSim • [Make us happy, write tests!](https://github.com/Filan-glitch/NetSim/wiki/Testing) • [Contact Us](https://github.com/Filan-glitch/NetSim/wiki/Contact)

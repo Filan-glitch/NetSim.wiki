@@ -10,7 +10,7 @@ We have divided our packages into two parts: headers and data sent by clients. T
 
 ## Cables
 
-Cables are represented as maps from MAC addresses to pointers to the next network member. As a result, cables do not have any physical limitations (e.g., speed). 
+Cables are represented as maps from MAC addresses to pointers to the next network member. As a result, cables do not have any physical limitations (e.g., speed).
 
 ## Caches
 
