@@ -1,5 +1,41 @@
 # Glossary
 
+## General Networking Terms
+
+- **Networking:** The practice of interconnecting devices and systems to enable communication and data exchange.
+
+- **Protocol:** A set of rules and conventions governing communication between devices on a network.
+
+- **OSI Model:** The Open Systems Interconnection model that defines seven layers to categorize network communication.
+
+- **IP Address:** A numerical label assigned to devices on a network, enabling them to communicate.
+
+- **Router:** A device that connects different networks and forwards data packets between them.
+
+- **Switch:** A network device that filters and forwards data packets between devices in a local area network (LAN).
+
+- **Gateway:** A device that connects different networks, translating between different communication protocols.
+
+- **Load Balancing:** Distributing network traffic across multiple servers or resources to optimize performance and reliability.
+
+- **Bandwidth:** The maximum data transfer rate of a network or connection, often measured in bits per second (bps).
+
+- **Latency:** The time delay between sending and receiving data, often referred to as "ping time."
+
+- **LAN (Local Area Network):** A network that covers a limited geographic area, such as a home, office, or campus.
+
+- **Subnet:** A portion of a larger network created by dividing the IP address range into smaller segments.
+
+- **DHCP (Dynamic Host Configuration Protocol):** A protocol that automatically assigns IP addresses to devices on a network.
+
+- **DNS (Domain Name System):** A system that translates human-readable domain names into IP addresses.
+
+- **IPv6:** The successor to IPv4, expanding the number of available IP addresses and addressing other limitations.
+
+- **MAC Address:** A unique hardware address assigned to network devices for identification.
+
+- **Packet:** A unit of data transmitted over a network, containing both the data and control information.
+
 ## HTTP Protocol
 
 - **HTTP (HyperText Transfer Protocol):** A fundamental protocol for communication on the World Wide Web, allowing clients and servers to exchange data.
