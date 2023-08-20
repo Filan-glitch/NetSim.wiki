@@ -17,6 +17,6 @@ We're always eager to hear from you! Whether you have a question, feedback, or j
 For more professional inquiries or to connect with us on a professional level, find our profiles on LinkedIn:
 
 - [Finn's LinkedIn](https://www.linkedin.com/in/filan)
-- [Felix's LinkedIn](https://www.linkedin.com/in/)
+- [Felix's LinkedIn](https://www.linkedin.com/in/felix-neufeld-644140289)
 
 We aim to respond as fast as possible. Thank you for reaching out!
