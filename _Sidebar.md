@@ -23,7 +23,7 @@
 - [Code of Conduct](https://github.com/Filan-glitch/NetSim/wiki/Code-of-Conduct)
 - [Testing](https://github.com/Filan-glitch/NetSim/wiki/Testing)
 - [Level of Abstraction](https://github.com/Filan-glitch/NetSim/wiki/Abstraction-Level)
-- [Design](https://github.com/Filan-glitch/NetSim/wiki/Design)s
+- [Design](https://github.com/Filan-glitch/NetSim/wiki/Design)
 - [Documentation](https://github.com/Filan-glitch/NetSim/wiki/Documentation)
 - [License](https://github.com/Filan-glitch/NetSim/wiki/License)
 - [Credits](https://github.com/Filan-glitch/NetSim/wiki/Credits)
