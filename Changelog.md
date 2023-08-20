@@ -10,8 +10,8 @@
 
 ### Known Issues
 
-- [] The resize of the host-widgets in the network tab is not working properly
-- [] When adding and then removing a server in the configuration screen, the screen will not be resized correctly
+- [ ] The resize of the host-widgets in the network tab is not working properly
+- [ ] When adding and then removing a server in the configuration screen, the screen will not be resized correctly
 
 ## Version 1.1.0
 
