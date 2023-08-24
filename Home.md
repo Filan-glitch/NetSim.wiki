@@ -8,12 +8,6 @@ NetSim is a network simulation tool which allows you to simulate a network with 
 
 NetSim is designed to provide an interactive and educational environment for learning about networking concepts. With the ability to create clients and servers, simulate HTTP GET requests, and exchange packets between devices, this simulator offers a hands-on experience for understanding networking principles.
 
-## Presentation
-
-<video width="480" height="480" controls>
-  <source src="videos/NetSim_Welcoming.mp4" type="video/mp4">
-</video>
-
 ## Where to start
 
 We recommend downloading and running the project to get started. You find more on this in the [Getting started](https://github.com/Filan-glitch/NetSim/wiki/Getting-started) page.
